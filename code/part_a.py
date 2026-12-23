@@ -42,7 +42,7 @@ def get_band(hour):
 
 
 def load_and_clean():
-    """Return the raw table, the clean table and the counts made while cleaning."""
+    """It returns the raw table, the clean table and the counts made while cleaning."""
     raw = load_csv("data/orders_raw.csv")
     stats = {}  # a notebook where each count is written down
 
